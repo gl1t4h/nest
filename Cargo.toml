@@ -53,6 +53,8 @@ members = [
 
 exclude = [
   "build",
+  # Nest is a separate engine with its own workspace.
+  "nest",
   "compiler/rustc_codegen_cranelift",
   "compiler/rustc_codegen_gcc",
   "src/bootstrap",
